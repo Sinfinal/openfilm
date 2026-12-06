@@ -1,5 +1,16 @@
 # @openfilm/desktop
 
+## 0.5.4
+
+### Patch Changes
+
+- [#586](https://github.com/openfilm/openfilm/pull/586) [`06a4244`](https://github.com/openfilm/openfilm/commit/06a4244a23d0c13a4e343feddd9a382543a3319b) Thanks [@riverisbuilding](https://github.com/riverisbuilding)! - When an agent update terminal closes, show that the result is unconfirmed instead of reporting a failed update, keep a verified current version, and record exits caused by signals.
+
+- [#576](https://github.com/openfilm/openfilm/pull/576) [`ee01518`](https://github.com/openfilm/openfilm/commit/ee01518a1147ecfeb74b2da83b3e92a0953c44ad) Thanks [@WEBGRS](https://github.com/WEBGRS)! - Desktop: a project deleted on the projects page leaves the projects in front. When it was the project whose tab was in front, its tab closed and the next project's tab came forward, so deleting one project seemed to open another (#570).
+
+- Updated dependencies [[`06a4244`](https://github.com/openfilm/openfilm/commit/06a4244a23d0c13a4e343feddd9a382543a3319b), [`c987f0c`](https://github.com/openfilm/openfilm/commit/c987f0c483a9e7145e2dc8b24e9e399bfa014977), [`817fef6`](https://github.com/openfilm/openfilm/commit/817fef6e2d487cc580645c2fba8908980e09bcc2)]:
+  - openfilm@0.5.4
+
 ## 0.5.3
 
 ### Patch Changes

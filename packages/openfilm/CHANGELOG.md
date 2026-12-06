@@ -1,5 +1,15 @@
 # openfilm
 
+## 0.5.4
+
+### Patch Changes
+
+- [#586](https://github.com/openfilm/openfilm/pull/586) [`06a4244`](https://github.com/openfilm/openfilm/commit/06a4244a23d0c13a4e343feddd9a382543a3319b) Thanks [@riverisbuilding](https://github.com/riverisbuilding)! - When an agent update terminal closes, show that the result is unconfirmed instead of reporting a failed update, keep a verified current version, and record exits caused by signals.
+
+- [#564](https://github.com/openfilm/openfilm/pull/564) [`c987f0c`](https://github.com/openfilm/openfilm/commit/c987f0c483a9e7145e2dc8b24e9e399bfa014977) Thanks [@Xiaobaicai350](https://github.com/Xiaobaicai350)! - Generate music and sound effects with Qwen Audio 3.1 TTS Next using an Alibaba Cloud Model Studio key.
+
+- [#573](https://github.com/openfilm/openfilm/pull/573) [`817fef6`](https://github.com/openfilm/openfilm/commit/817fef6e2d487cc580645c2fba8908980e09bcc2) Thanks [@o-gojayev](https://github.com/o-gojayev)! - Subtitles with word highlight read as the plain subtitles do: "So, uh, we start at eight." is drawn "So, we start at eight.", where it came out as "So,uh,we start at eight." Captions made of what is said no longer time a left-out "um" inside a word such as "album".
+
 ## 0.5.3
 
 ### Patch Changes
